@@ -1,0 +1,11 @@
+* {
+  transition: all calc(.45s * var(--motion)) cubic-bezier(.2,.8,.2,1);
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.05);
+}
+
+.search:focus-within {
+  transform: scale(1.03);
+}

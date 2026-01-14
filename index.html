@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>NeoTab Pro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- CSS（路径修正） -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+<!-- 动态壁纸（不写 src，交给 JS） -->
+<video id="bgVideo" class="wallpaper" autoplay muted loop playsinline></video>
+
+<div class="app">
+
+  <div class="time">
+    <div id="clock"></div>
+    <div id="date"></div>
+  </div>
+
+  <div class="search glass">
+    <select id="engine">
+      <option value="google">Google</option>
+      <option value="bing">Bing</option>
+    </select>
+    <input id="searchInput" placeholder="搜索…" autocomplete="off">
+    <ul id="suggestions"></ul>
+  </div>
+
+  <div class="weather glass" id="weather">天气加载中…</div>
+
+  <div class="cards">
+    <div class="card" data-url="https://www.google.com">Google</div>
+    <div class="card" data-url="https://github.com">GitHub</div>
+    <div class="card" data-url="https://www.youtube.com">YouTube</div>
+    <div class="card" id="openSettings">设置</div>
+  </div>
+
+</div>
+
+<div class="settings glass" id="settings">
+  <h3>设置</h3>
+  <label>动画强度 <input type="range" id="motion" min="0" max="1" step="0.1"></label>
+  <label>模糊强度 <input type="range" id="blur" min="10" max="40" step="2"></label>
+  <button id="reset">重置</button>
+  <button id="export">导出</button>
+  <input type="file" id="import">
+</div>
+
+<!-- JS（路径修正，无 inline，CSP 合规） -->
+<script src="js/main.js"></script>
+<script src="js/weather.js"></script>
+<script src="js/settings.js"></script>
+
+</body>
+</html>

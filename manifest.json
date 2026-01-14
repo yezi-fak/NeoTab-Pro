@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "NeoTab Pro",
+  "description": "iOS 17 / macOS Sonoma 风格的玻璃态动态主页",
+  "version": "1.0.0",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://api.open-meteo.com/*",
+    "https://api.weatherapi.com/*"
+  ]
+}

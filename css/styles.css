@@ -1,0 +1,96 @@
+:root {
+  --blur: 24px;
+  --motion: 1;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif;
+  color: white;
+  background: black;
+  overflow: hidden;
+}
+
+.wallpaper {
+  position: fixed;
+  inset: 0;
+  object-fit: cover;
+  filter: blur(8px) brightness(0.7);
+}
+
+.app {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.glass {
+  backdrop-filter: blur(var(--blur));
+  background: linear-gradient(
+    135deg,
+    rgba(255,255,255,0.25),
+    rgba(255,255,255,0.08)
+  );
+  border-radius: 22px;
+  box-shadow: 0 30px 80px rgba(0,0,0,.45);
+}
+
+.time #clock {
+  font-size: 72px;
+  font-weight: 700;
+}
+
+.search {
+  width: min(560px, 90%);
+  padding: 14px;
+  display: flex;
+  gap: 10px;
+  position: relative;
+}
+
+.search input, .search select {
+  background: none;
+  border: none;
+  color: white;
+  outline: none;
+}
+
+.weather {
+  padding: 14px 22px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  width: min(700px, 90%);
+}
+
+.card {
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.settings {
+  position: fixed;
+  right: 30px;
+  top: 30px;
+  width: 260px;
+  padding: 20px;
+  display: none;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.settings.show { display: flex; }
